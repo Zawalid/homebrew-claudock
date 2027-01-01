@@ -1,8 +1,8 @@
 # Homebrew cask for Claudock. Lives in the tap repository Zawalid/homebrew-claudock as Casks/claudock.rb.
 # `scripts/cask.sh <version>` prints this file with the version and the DMG's SHA-256 filled in.
 cask "claudock" do
-  version "0.7.0"
-  sha256 "e09e5e15c1a78b8a2795079eaad62033368fdd152dad559436976468aca558d5"
+  version "0.8.0"
+  sha256 "5a0e123063d62430c4eceaef75bb6e99e1c0573372708ae8f335f1c034361663"
 
   url "https://github.com/Zawalid/Claudock/releases/download/v#{version}/Claudock-#{version}.dmg"
   name "Claudock"
